@@ -1,0 +1,28 @@
+h1{
+  background-color:navy;
+  color:white;
+  padding:20px;
+}
+
+nav{
+  background-color:black;
+  padding:15px;
+}
+
+nav a{
+  color:white;
+  text-decoration:none;
+  padding:10px;
+}
+
+nav a:hover{
+  background-color:orange;
+}
+
+h2{
+  color:darkblue;
+}
+
+p{
+  font-size:18px;
+}
